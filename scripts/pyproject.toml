@@ -5,7 +5,7 @@ description = "MAUDE download, exploration and seed-data scripts."
 requires-python = ">=3.14,<3.15"
 dependencies = [
   "anthropic>=1.0",
-  "httpx>=0.28",
+  "httpx>=0.29.0",
   "infallible-contracts",
   "ipykernel>=6.29",
   "pandas>=2.3",
